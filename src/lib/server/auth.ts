@@ -1,11 +1,11 @@
-import pkg from '@prisma/client';
-
-const { Prisma } = pkg;
+import PrismaPkg from '@prisma/client';
 import bcrypt from 'bcryptjs';
 import { createHash, randomBytes } from 'node:crypto';
 import { dev } from '$app/environment';
 
 import prisma from './prisma';
+
+const Prisma = PrismaPkg.Prisma;
 
 const SESSION_MAX_AGE = 60 * 60 * 24 * 14; // 14 days
 export const SESSION_COOKIE_NAME = 'punchingcards_session';

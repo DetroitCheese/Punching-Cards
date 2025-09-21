@@ -1,7 +1,6 @@
-import pkg from '@prisma/client';
+import PrismaPkg from '@prisma/client';
 
-const { PrismaClient } = pkg;
-
+const PrismaClient = PrismaPkg.PrismaClient;
 type PrismaClientInstance = InstanceType<typeof PrismaClient>;
 
 const globalForPrisma = globalThis as unknown as { prisma?: PrismaClientInstance };
