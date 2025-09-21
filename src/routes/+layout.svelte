@@ -7,7 +7,8 @@
 
   export let data;
 
-  const { user } = data;
+  let user = data?.user ?? null;
+  $: user = data?.user ?? null;
 
   $: currentPath = $page.url.pathname;
   $: filteredLinks = navLinks.filter((link) => {

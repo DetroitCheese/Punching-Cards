@@ -1,4 +1,6 @@
-import { Prisma } from '@prisma/client';
+import pkg from '@prisma/client';
+
+const { Prisma } = pkg;
 import bcrypt from 'bcryptjs';
 import { createHash, randomBytes } from 'node:crypto';
 import { dev } from '$app/environment';
